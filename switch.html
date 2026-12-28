@@ -1,0 +1,2807 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Switch CRMs Without Losing Data | Grownue</title>
+    <meta
+      name="description"
+      content="Move to Grownue from a spreadsheet or another CRM. Review your data before you go live, and keep both systems in sync while you try it."
+    />
+    <link rel="canonical" href="https://grownue.com/switch" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Grownue" />
+    <meta property="og:title" content="Switch CRMs Without Losing Data | Grownue" />
+    <meta
+      property="og:description"
+      content="Move to Grownue from a spreadsheet or another CRM. Review your data before you go live, and keep both systems in sync while you try it."
+    />
+    <meta property="og:url" content="https://grownue.com/switch" />
+    <meta property="og:image" content="https://grownue.com/assets/images/share.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Grownue: the CRM that follows up for you" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#032D60" />
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png" />
+    <link rel="preload" href="assets/fonts/outfit-latin-400.woff2" as="font" type="font/woff2" crossorigin="" />
+    <link rel="preload" href="assets/fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin="" />
+    <link rel="stylesheet" href="assets/css/site.css" />
+    <script defer="" src="assets/js/grownue.js"></script>
+    <script defer="" src="assets/js/pages/switch.js"></script>
+  </head>
+  <body>
+    <div
+      style="
+        font-family: Inter, 'Segoe UI', sans-serif;
+        color: #032d60;
+        background: #ffffff;
+        overflow-x: clip;
+        font-size: 16px;
+        line-height: 1.5;
+      "
+    >
+      <main>
+        <div
+          style="
+            background:
+              radial-gradient(
+                70% 26% at 50% 74%,
+                rgba(234, 245, 254, 0.85) 0%,
+                rgba(144, 208, 254, 0.45) 45%,
+                rgba(144, 208, 254, 0) 100%
+              ),
+              radial-gradient(56% 44% at 6% 58%, rgba(26, 185, 255, 0.42), rgba(26, 185, 255, 0) 70%),
+              radial-gradient(50% 42% at 96% 52%, rgba(1, 118, 211, 0.55), rgba(1, 118, 211, 0) 70%),
+              linear-gradient(180deg, #032d60 0%, #0b5cab 34%, #0d84ce 54%, #90d0fe 76%, #eaf5fe 92%, #ffffff 99.5%);
+          "
+        >
+          <header
+            style="
+              max-width: 1240px;
+              box-sizing: border-box;
+              margin: 0 auto;
+              padding: 18px 24px;
+              display: flex;
+              align-items: center;
+              gap: 36px;
+              font-size: 16px;
+              font-weight: 500;
+              color: #ffffff;
+              position: relative;
+              z-index: 5;
+            "
+          >
+            <a
+              href="index.html"
+              style="
+                display: flex;
+                align-items: center;
+                gap: 10px;
+                text-decoration: none;
+                font-weight: 600;
+                font-size: 21px;
+                letter-spacing: -0.02em;
+                font-family: Outfit, sans-serif;
+                min-height: 44px;
+              "
+              ><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true">
+                <rect width="32" height="32" rx="8" fill="#FFFFFF"></rect>
+                <path
+                  d="M7 21.500h6l4-7h8"
+                  fill="none"
+                  stroke="#032D60"
+                  stroke-width="2.600"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                ></path>
+                <circle cx="7.500" cy="21.500" r="3" fill="#032D60"></circle>
+                <circle cx="24.500" cy="14.500" r="4" fill="#0D9DDA"></circle></svg
+              >grownue</a
+            >
+            <nav class="wide" aria-label="Main" style="display: flex; gap: 28px">
+              <a
+                href="product.html"
+                style="
+                  padding: 10px 0;
+                  text-decoration: none;
+                  text-decoration-thickness: 2px;
+                  text-underline-offset: 7px;
+                "
+                >Product</a
+              ><a
+                href="solutions.html"
+                style="
+                  padding: 10px 0;
+                  text-decoration: none;
+                  text-decoration-thickness: 2px;
+                  text-underline-offset: 7px;
+                "
+                >Solutions</a
+              >
+              <details class="dd" style="position: relative">
+                <summary
+                  style="
+                    padding: 10px 0;
+                    display: flex;
+                    align-items: center;
+                    gap: 7px;
+                    text-decoration: none;
+                    text-decoration-thickness: 2px;
+                    text-underline-offset: 7px;
+                  "
+                >
+                  Industries<svg
+                    width="13"
+                    height="13"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                    style="flex: none"
+                  >
+                    <path d="M4 6.500l4 4 4-4"></path>
+                  </svg>
+                </summary>
+                <div
+                  style="
+                    position: absolute;
+                    z-index: 9;
+                    top: 50px;
+                    left: -20px;
+                    width: 500px;
+                    box-sizing: border-box;
+                    background: #ffffff;
+                    border-radius: 14px;
+                    box-shadow:
+                      0 0 0 1px rgba(3, 45, 96, 0.06),
+                      0 18px 40px -18px rgba(3, 45, 96, 0.5);
+                    color: #032d60;
+                    padding: 12px;
+                  "
+                >
+                  <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px">
+                    <a
+                      href="industries/manufacturing-crm.html"
+                      style="
+                        display: flex;
+                        align-items: center;
+                        gap: 12px;
+                        padding: 11px 12px;
+                        border-radius: 9px;
+                        text-decoration: none;
+                        background: transparent;
+                      "
+                      ><span
+                        style="
+                          flex: none;
+                          width: 34px;
+                          height: 34px;
+                          border-radius: 9px;
+                          background: #cfe9fe;
+                          display: flex;
+                          align-items: center;
+                          justify-content: center;
+                        "
+                        ><svg
+                          width="18"
+                          height="18"
+                          viewBox="0 0 16 16"
+                          fill="none"
+                          stroke="#0B5CAB"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          aria-hidden="true"
+                          style="flex: none"
+                        >
+                          <path
+                            d="M2.500 13.500V7l3.500 2V7l3.500 2V3.500h4v10zM5 11.500h1M8 11.500h1"
+                          ></path></svg></span
+                      >Manufacturing</a
+                    ><a
+                      href="industries/real-estate-crm.html"
+                      style="
+                        display: flex;
+                        align-items: center;
+                        gap: 12px;
+                        padding: 11px 12px;
+                        border-radius: 9px;
+                        text-decoration: none;
+                        background: transparent;
+                      "
+                      ><span
+                        style="
+                          flex: none;
+                          width: 34px;
+                          height: 34px;
+                          border-radius: 9px;
+                          background: #cfe9fe;
+                          display: flex;
+                          align-items: center;
+                          justify-content: center;
+                        "
+                        ><svg
+                          width="18"
+                          height="18"
+                          viewBox="0 0 16 16"
+                          fill="none"
+                          stroke="#0B5CAB"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          aria-hidden="true"
+                          style="flex: none"
+                        >
+                          <path d="M2.500 7.500 8 3l5.500 4.500V13h-11zM6.500 13V9.500h3V13"></path></svg></span
+                      >Real estate</a
+                    ><a
+                      href="industries/higher-education-crm.html"
+                      style="
+                        display: flex;
+                        align-items: center;
+                        gap: 12px;
+                        padding: 11px 12px;
+                        border-radius: 9px;
+                        text-decoration: none;
+                        background: transparent;
+                      "
+                      ><span
+                        style="
+                          flex: none;
+                          width: 34px;
+                          height: 34px;
+                          border-radius: 9px;
+                          background: #cfe9fe;
+                          display: flex;
+                          align-items: center;
+                          justify-content: center;
+                        "
+                        ><svg
+                          width="18"
+                          height="18"
+                          viewBox="0 0 16 16"
+                          fill="none"
+                          stroke="#0B5CAB"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          aria-hidden="true"
+                          style="flex: none"
+                        >
+                          <path
+                            d="M1.500 6.500 8 3.500l6.500 3L8 9.500zM4 8v3.500c2 1.600 6 1.600 8 0V8"
+                          ></path></svg></span
+                      >Higher education</a
+                    ><a
+                      href="industries/edtech-crm.html"
+                      style="
+                        display: flex;
+                        align-items: center;
+                        gap: 12px;
+                        padding: 11px 12px;
+                        border-radius: 9px;
+                        text-decoration: none;
+                        background: transparent;
+                      "
+                      ><span
+                        style="
+                          flex: none;
+                          width: 34px;
+                          height: 34px;
+                          border-radius: 9px;
+                          background: #cfe9fe;
+                          display: flex;
+                          align-items: center;
+                          justify-content: center;
+                        "
+                        ><svg
+                          width="18"
+                          height="18"
+                          viewBox="0 0 16 16"
+                          fill="none"
+                          stroke="#0B5CAB"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          aria-hidden="true"
+                          style="flex: none"
+                        >
+                          <path d="M2.500 3.500h11v7.500h-11zM5.500 13.500h5M7 5.500v3.500l3-1.750z"></path></svg></span
+                      >EdTech</a
+                    ><a
+                      href="industries/coaching-institute-crm.html"
+                      style="
+                        display: flex;
+                        align-items: center;
+                        gap: 12px;
+                        padding: 11px 12px;
+                        border-radius: 9px;
+                        text-decoration: none;
+                        background: transparent;
+                      "
+                      ><span
+                        style="
+                          flex: none;
+                          width: 34px;
+                          height: 34px;
+                          border-radius: 9px;
+                          background: #cfe9fe;
+                          display: flex;
+                          align-items: center;
+                          justify-content: center;
+                        "
+                        ><svg
+                          width="18"
+                          height="18"
+                          viewBox="0 0 16 16"
+                          fill="none"
+                          stroke="#0B5CAB"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          aria-hidden="true"
+                          style="flex: none"
+                        >
+                          <path
+                            d="M8 4.500C6 3 4 3 2 3.500V12c2-.5 4-.5 6 1 2-1.500 4-1.500 6-1V3.500c-2-.5-4-.5-6 1zM8 4.500V13"
+                          ></path></svg></span
+                      >Coaching institutes</a
+                    ><a
+                      href="industries/financial-services-crm.html"
+                      style="
+                        display: flex;
+                        align-items: center;
+                        gap: 12px;
+                        padding: 11px 12px;
+                        border-radius: 9px;
+                        text-decoration: none;
+                        background: transparent;
+                      "
+                      ><span
+                        style="
+                          flex: none;
+                          width: 34px;
+                          height: 34px;
+                          border-radius: 9px;
+                          background: #cfe9fe;
+                          display: flex;
+                          align-items: center;
+                          justify-content: center;
+                        "
+                        ><svg
+                          width="18"
+                          height="18"
+                          viewBox="0 0 16 16"
+                          fill="none"
+                          stroke="#0B5CAB"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          aria-hidden="true"
+                          style="flex: none"
+                        >
+                          <path d="M4.500 3h7M4.500 6h7M6 3c4.500 0 4.500 6 0 6H4.500L10 13.500"></path></svg></span
+                      >Financial services</a
+                    ><a
+                      href="industries/insurance-crm.html"
+                      style="
+                        display: flex;
+                        align-items: center;
+                        gap: 12px;
+                        padding: 11px 12px;
+                        border-radius: 9px;
+                        text-decoration: none;
+                        background: transparent;
+                      "
+                      ><span
+                        style="
+                          flex: none;
+                          width: 34px;
+                          height: 34px;
+                          border-radius: 9px;
+                          background: #cfe9fe;
+                          display: flex;
+                          align-items: center;
+                          justify-content: center;
+                        "
+                        ><svg
+                          width="18"
+                          height="18"
+                          viewBox="0 0 16 16"
+                          fill="none"
+                          stroke="#0B5CAB"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          aria-hidden="true"
+                          style="flex: none"
+                        >
+                          <path
+                            d="M8 2l5 2v4c0 3-2 5-5 6-3-1-5-3-5-6V4zM5.800 8l1.600 1.600L10.500 6.500"
+                          ></path></svg></span
+                      >Insurance</a
+                    ><a
+                      href="industries/healthcare-crm.html"
+                      style="
+                        display: flex;
+                        align-items: center;
+                        gap: 12px;
+                        padding: 11px 12px;
+                        border-radius: 9px;
+                        text-decoration: none;
+                        background: transparent;
+                      "
+                      ><span
+                        style="
+                          flex: none;
+                          width: 34px;
+                          height: 34px;
+                          border-radius: 9px;
+                          background: #cfe9fe;
+                          display: flex;
+                          align-items: center;
+                          justify-content: center;
+                        "
+                        ><svg
+                          width="18"
+                          height="18"
+                          viewBox="0 0 16 16"
+                          fill="none"
+                          stroke="#0B5CAB"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          aria-hidden="true"
+                          style="flex: none"
+                        >
+                          <path
+                            d="M8 13.500S2.500 10 2.500 6.300A2.800 2.800 0 0 1 8 5a2.800 2.800 0 0 1 5.500 1.300C13.500 10 8 13.500 8 13.500z"
+                          ></path></svg></span
+                      >Healthcare</a
+                    ><a
+                      href="industries/travel-crm.html"
+                      style="
+                        display: flex;
+                        align-items: center;
+                        gap: 12px;
+                        padding: 11px 12px;
+                        border-radius: 9px;
+                        text-decoration: none;
+                        background: transparent;
+                      "
+                      ><span
+                        style="
+                          flex: none;
+                          width: 34px;
+                          height: 34px;
+                          border-radius: 9px;
+                          background: #cfe9fe;
+                          display: flex;
+                          align-items: center;
+                          justify-content: center;
+                        "
+                        ><svg
+                          width="18"
+                          height="18"
+                          viewBox="0 0 16 16"
+                          fill="none"
+                          stroke="#0B5CAB"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          aria-hidden="true"
+                          style="flex: none"
+                        >
+                          <path d="M14 2.500 2 7l4.500 2L9 13.500zM6.500 9 14 2.500"></path></svg></span
+                      >Travel</a
+                    ><a
+                      href="industries/it-services-crm.html"
+                      style="
+                        display: flex;
+                        align-items: center;
+                        gap: 12px;
+                        padding: 11px 12px;
+                        border-radius: 9px;
+                        text-decoration: none;
+                        background: transparent;
+                      "
+                      ><span
+                        style="
+                          flex: none;
+                          width: 34px;
+                          height: 34px;
+                          border-radius: 9px;
+                          background: #cfe9fe;
+                          display: flex;
+                          align-items: center;
+                          justify-content: center;
+                        "
+                        ><svg
+                          width="18"
+                          height="18"
+                          viewBox="0 0 16 16"
+                          fill="none"
+                          stroke="#0B5CAB"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          aria-hidden="true"
+                          style="flex: none"
+                        >
+                          <path
+                            d="M5.500 4.500 2 8l3.500 3.500M10.500 4.500 14 8l-3.500 3.500M9 3.500l-2 9"
+                          ></path></svg></span
+                      >IT services</a
+                    ><a
+                      href="industries/marketing-agency-crm.html"
+                      style="
+                        display: flex;
+                        align-items: center;
+                        gap: 12px;
+                        padding: 11px 12px;
+                        border-radius: 9px;
+                        text-decoration: none;
+                        background: transparent;
+                      "
+                      ><span
+                        style="
+                          flex: none;
+                          width: 34px;
+                          height: 34px;
+                          border-radius: 9px;
+                          background: #cfe9fe;
+                          display: flex;
+                          align-items: center;
+                          justify-content: center;
+                        "
+                        ><svg
+                          width="18"
+                          height="18"
+                          viewBox="0 0 16 16"
+                          fill="none"
+                          stroke="#0B5CAB"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          aria-hidden="true"
+                          style="flex: none"
+                        >
+                          <path d="M2.500 6.500v3H5L11 13V3L5 6.500zM13 6.500v3M5 9.500l1 3.500"></path></svg></span
+                      >Marketing agencies</a
+                    >
+                  </div>
+                  <a
+                    href="industries/index.html"
+                    style="
+                      display: block;
+                      margin-top: 8px;
+                      padding: 13px 12px 5px;
+                      border-top: 1px solid #dce6f0;
+                      color: #0176d3;
+                      text-underline-offset: 4px;
+                    "
+                    >Explore all industries</a
+                  >
+                </div>
+              </details>
+              <a
+                href="switch.html"
+                aria-current="page"
+                style="
+                  padding: 10px 0;
+                  text-decoration: underline;
+                  text-decoration-thickness: 2px;
+                  text-underline-offset: 7px;
+                "
+                >Switching</a
+              ><a
+                href="pricing.html"
+                style="
+                  padding: 10px 0;
+                  text-decoration: none;
+                  text-decoration-thickness: 2px;
+                  text-underline-offset: 7px;
+                "
+                >Pricing</a
+              >
+            </nav>
+            <span class="wide" style="margin-left: auto"
+              ><a
+                href="demo.html"
+                style="
+                  background: #ffffff;
+                  color: #032d60;
+                  text-decoration: none;
+                  border-radius: 10px;
+                  height: 46px;
+                  padding: 0 22px;
+                  display: inline-flex;
+                  align-items: center;
+                  font-weight: 500;
+                  font-size: 16px;
+                  white-space: nowrap;
+                "
+                >Get a demo</a
+              ></span
+            >
+            <details class="phone" style="margin-left: auto">
+              <summary
+                style="
+                  border-radius: 10px;
+                  box-shadow: inset 0 0 0 1px currentColor;
+                  height: 44px;
+                  padding: 0 16px;
+                  display: flex;
+                  align-items: center;
+                "
+              >
+                Menu
+              </summary>
+              <nav
+                aria-label="Phone"
+                style="
+                  position: absolute;
+                  left: 24px;
+                  right: 24px;
+                  top: 74px;
+                  background: #ffffff;
+                  border-radius: 14px;
+                  box-shadow:
+                    0 0 0 1px rgba(3, 45, 96, 0.06),
+                    0 18px 40px -18px rgba(3, 45, 96, 0.5);
+                  color: #032d60;
+                  padding: 10px 20px;
+                  display: flex;
+                  flex-direction: column;
+                "
+              >
+                <a
+                  href="product.html"
+                  style="
+                    padding: 12px 0;
+                    text-decoration: none;
+                    text-decoration-thickness: 2px;
+                    text-underline-offset: 7px;
+                  "
+                  >Product</a
+                ><a
+                  href="solutions.html"
+                  style="
+                    padding: 12px 0;
+                    text-decoration: none;
+                    text-decoration-thickness: 2px;
+                    text-underline-offset: 7px;
+                  "
+                  >Solutions</a
+                ><a
+                  href="industries/index.html"
+                  style="
+                    padding: 12px 0;
+                    text-decoration: none;
+                    text-decoration-thickness: 2px;
+                    text-underline-offset: 7px;
+                  "
+                  >Industries</a
+                ><a
+                  href="switch.html"
+                  aria-current="page"
+                  style="
+                    padding: 12px 0;
+                    text-decoration: underline;
+                    text-decoration-thickness: 2px;
+                    text-underline-offset: 7px;
+                  "
+                  >Switching</a
+                ><a
+                  href="pricing.html"
+                  style="
+                    padding: 12px 0;
+                    text-decoration: none;
+                    text-decoration-thickness: 2px;
+                    text-underline-offset: 7px;
+                  "
+                  >Pricing</a
+                ><a href="demo.html" style="padding: 12px 0; text-decoration: none">Get a demo</a>
+              </nav>
+            </details>
+          </header>
+          <section
+            style="
+              max-width: 1240px;
+              box-sizing: border-box;
+              margin: 0 auto;
+              padding: 64px 24px 48px;
+              color: #ffffff;
+              display: flex;
+              flex-wrap: wrap;
+              gap: 24px 64px;
+              align-items: flex-end;
+              justify-content: space-between;
+            "
+          >
+            <h1
+              style="
+                margin: 0;
+                font-weight: 400;
+                font-size: clamp(42px, 6vw, 86px);
+                line-height: 1.04;
+                letter-spacing: -0.028em;
+                text-wrap: balance;
+                flex: 1 1 640px;
+                max-width: 13ch;
+              "
+            >
+              Switch CRMs with confidence
+            </h1>
+            <div style="flex: 0 1 390px">
+              <p style="margin: 0 0 22px; font-size: 19px; line-height: 1.5">
+                Bring your data, your history and your team. Grownue does the heavy lifting, and you stay in control.
+                Try it with this messy spreadsheet.
+              </p>
+              <a
+                href="demo.html"
+                style="
+                  background: #ffffff;
+                  color: #032d60;
+                  text-decoration: none;
+                  border-radius: 10px;
+                  height: 52px;
+                  padding: 0 22px;
+                  display: inline-flex;
+                  align-items: center;
+                  font-weight: 500;
+                  font-size: 16px;
+                  white-space: nowrap;
+                "
+                >Get a demo</a
+              >
+            </div>
+          </section>
+          <section
+            aria-label="Try cleaning up a file"
+            style="max-width: 1240px; box-sizing: border-box; margin: 0 auto; padding: 0 24px 150px"
+          >
+            <div
+              style="
+                border-radius: 26px;
+                background: rgba(255, 255, 255, 0.3);
+                box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.5);
+                padding: clamp(5px, 0.8vw, 10px);
+              "
+            >
+              <div
+                style="
+                  border-radius: 16px;
+                  background: #ffffff;
+                  box-shadow:
+                    0 0 0 1px rgba(3, 45, 96, 0.08),
+                    0 2px 4px rgba(3, 45, 96, 0.05),
+                    0 30px 70px -24px rgba(3, 45, 96, 0.5);
+                  overflow: hidden;
+                  display: flex;
+                  flex-wrap: wrap;
+                  font-size: 15px;
+                  line-height: 1.42;
+                  color: #032d60;
+                "
+              >
+                <div style="flex: 999 1 560px; min-width: 0">
+                  <div
+                    style="
+                      display: flex;
+                      align-items: center;
+                      gap: 10px;
+                      height: 54px;
+                      padding: 0 16px;
+                      border-bottom: 1px solid #dce6f0;
+                    "
+                  >
+                    <strong style="font-weight: 600; font-size: 16px">customers-final-v3.xlsx</strong
+                    ><span style="margin-left: auto; color: #44566c" data-text="{{ rowNote }}">8 rows</span>
+                  </div>
+                  <div
+                    role="region"
+                    aria-label="Example spreadsheet"
+                    tabindex="0"
+                    style="overflow-x: auto; min-height: 442px"
+                  >
+                    <table class="t" style="width: 100%; min-width: 620px; text-align: left">
+                      <thead>
+                        <tr>
+                          <th
+                            scope="col"
+                            style="
+                              width: 32%;
+                              padding: 0 8px 0 14px;
+                              height: 40px;
+                              font-weight: 500;
+                              color: #44566c;
+                              border-bottom: 1px solid #dce6f0;
+                            "
+                          >
+                            Company
+                          </th>
+                          <th
+                            scope="col"
+                            style="
+                              width: 25%;
+                              padding: 0 8px 0 14px;
+                              height: 40px;
+                              font-weight: 500;
+                              color: #44566c;
+                              border-bottom: 1px solid #dce6f0;
+                            "
+                          >
+                            Contact
+                          </th>
+                          <th
+                            scope="col"
+                            style="
+                              width: 18%;
+                              padding: 0 8px 0 14px;
+                              height: 40px;
+                              font-weight: 500;
+                              color: #44566c;
+                              border-bottom: 1px solid #dce6f0;
+                            "
+                          >
+                            Value
+                          </th>
+                          <th
+                            scope="col"
+                            style="
+                              width: 25%;
+                              padding: 0 8px 0 14px;
+                              height: 40px;
+                              font-weight: 500;
+                              color: #44566c;
+                              border-bottom: 1px solid #dce6f0;
+                            "
+                          >
+                            Stage
+                          </th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <template data-for="{{ rows }}" data-as="r"
+                          ><tr>
+                            <th
+                              scope="row"
+                              data-bind-style="padding: 0 8px 0 14px; height: 50px; border-bottom: 1px solid #DCE6F0; white-space: nowrap; background: {{ r.bg }}; font-weight: 500"
+                              data-text="{{ r.n }}"
+                            ></th>
+                            <td
+                              data-bind-style="padding: 0 8px 0 14px; height: 50px; border-bottom: 1px solid #DCE6F0; white-space: nowrap; background: {{ r.bg }}; color: {{ r.ci }}"
+                              data-text="{{ r.c }}"
+                            ></td>
+                            <td
+                              data-bind-style="padding: 0 8px 0 14px; height: 50px; border-bottom: 1px solid #DCE6F0; white-space: nowrap; background: {{ r.bg }}"
+                              data-text="{{ r.v }}"
+                            ></td>
+                            <td
+                              data-bind-style="padding: 0 8px 0 14px; height: 50px; border-bottom: 1px solid #DCE6F0; white-space: nowrap; background: {{ r.bg }}"
+                            >
+                              <span
+                                data-bind-style="background: {{ r.sb }}; color: {{ r.sc }}; border-radius: 5px; padding: {{ r.sp }}; font-weight: {{ r.sw }}"
+                                data-text="{{ r.s }}"
+                              ></span>
+                            </td></tr
+                        ></template>
+                        <tr data-r>
+                          <th
+                            scope="row"
+                            data-bind-style="padding: 0 8px 0 14px; height: 50px; border-bottom: 1px solid #DCE6F0; white-space: nowrap; background: {{ r.bg }}; font-weight: 500"
+                            data-text="{{ r.n }}"
+                            style="
+                              padding: 0 8px 0 14px;
+                              height: 50px;
+                              border-bottom: 1px solid #dce6f0;
+                              white-space: nowrap;
+                              background: #ffffff;
+                              font-weight: 500;
+                            "
+                          >
+                            juno solar
+                          </th>
+                          <td
+                            data-bind-style="padding: 0 8px 0 14px; height: 50px; border-bottom: 1px solid #DCE6F0; white-space: nowrap; background: {{ r.bg }}; color: {{ r.ci }}"
+                            data-text="{{ r.c }}"
+                            style="
+                              padding: 0 8px 0 14px;
+                              height: 50px;
+                              border-bottom: 1px solid #dce6f0;
+                              white-space: nowrap;
+                              background: #ffffff;
+                              color: #3b4e66;
+                            "
+                          >
+                            Mara
+                          </td>
+                          <td
+                            data-bind-style="padding: 0 8px 0 14px; height: 50px; border-bottom: 1px solid #DCE6F0; white-space: nowrap; background: {{ r.bg }}"
+                            data-text="{{ r.v }}"
+                            style="
+                              padding: 0 8px 0 14px;
+                              height: 50px;
+                              border-bottom: 1px solid #dce6f0;
+                              white-space: nowrap;
+                              background: #ffffff;
+                            "
+                          >
+                            24000
+                          </td>
+                          <td
+                            data-bind-style="padding: 0 8px 0 14px; height: 50px; border-bottom: 1px solid #DCE6F0; white-space: nowrap; background: {{ r.bg }}"
+                            style="
+                              padding: 0 8px 0 14px;
+                              height: 50px;
+                              border-bottom: 1px solid #dce6f0;
+                              white-space: nowrap;
+                              background: #ffffff;
+                            "
+                          >
+                            <span
+                              data-bind-style="background: {{ r.sb }}; color: {{ r.sc }}; border-radius: 5px; padding: {{ r.sp }}; font-weight: {{ r.sw }}"
+                              data-text="{{ r.s }}"
+                              style="
+                                background: transparent;
+                                color: #3b4e66;
+                                border-radius: 5px;
+                                padding: 3px 0;
+                                font-weight: 400;
+                              "
+                              >warm</span
+                            >
+                          </td>
+                        </tr>
+                        <tr data-r>
+                          <th
+                            scope="row"
+                            data-bind-style="padding: 0 8px 0 14px; height: 50px; border-bottom: 1px solid #DCE6F0; white-space: nowrap; background: {{ r.bg }}; font-weight: 500"
+                            data-text="{{ r.n }}"
+                            style="
+                              padding: 0 8px 0 14px;
+                              height: 50px;
+                              border-bottom: 1px solid #dce6f0;
+                              white-space: nowrap;
+                              background: #fef4e4;
+                              font-weight: 500;
+                            "
+                          >
+                            Juno Solar Ltd
+                          </th>
+                          <td
+                            data-bind-style="padding: 0 8px 0 14px; height: 50px; border-bottom: 1px solid #DCE6F0; white-space: nowrap; background: {{ r.bg }}; color: {{ r.ci }}"
+                            data-text="{{ r.c }}"
+                            style="
+                              padding: 0 8px 0 14px;
+                              height: 50px;
+                              border-bottom: 1px solid #dce6f0;
+                              white-space: nowrap;
+                              background: #fef4e4;
+                              color: #3b4e66;
+                            "
+                          >
+                            mara l.
+                          </td>
+                          <td
+                            data-bind-style="padding: 0 8px 0 14px; height: 50px; border-bottom: 1px solid #DCE6F0; white-space: nowrap; background: {{ r.bg }}"
+                            data-text="{{ r.v }}"
+                            style="
+                              padding: 0 8px 0 14px;
+                              height: 50px;
+                              border-bottom: 1px solid #dce6f0;
+                              white-space: nowrap;
+                              background: #fef4e4;
+                            "
+                          >
+                            $24k
+                          </td>
+                          <td
+                            data-bind-style="padding: 0 8px 0 14px; height: 50px; border-bottom: 1px solid #DCE6F0; white-space: nowrap; background: {{ r.bg }}"
+                            style="
+                              padding: 0 8px 0 14px;
+                              height: 50px;
+                              border-bottom: 1px solid #dce6f0;
+                              white-space: nowrap;
+                              background: #fef4e4;
+                            "
+                          >
+                            <span
+                              data-bind-style="background: {{ r.sb }}; color: {{ r.sc }}; border-radius: 5px; padding: {{ r.sp }}; font-weight: {{ r.sw }}"
+                              data-text="{{ r.s }}"
+                              style="
+                                background: transparent;
+                                color: #3b4e66;
+                                border-radius: 5px;
+                                padding: 3px 0;
+                                font-weight: 400;
+                              "
+                              >blank</span
+                            >
+                          </td>
+                        </tr>
+                        <tr data-r>
+                          <th
+                            scope="row"
+                            data-bind-style="padding: 0 8px 0 14px; height: 50px; border-bottom: 1px solid #DCE6F0; white-space: nowrap; background: {{ r.bg }}; font-weight: 500"
+                            data-text="{{ r.n }}"
+                            style="
+                              padding: 0 8px 0 14px;
+                              height: 50px;
+                              border-bottom: 1px solid #dce6f0;
+                              white-space: nowrap;
+                              background: #fef4e4;
+                              font-weight: 500;
+                            "
+                          >
+                            JUNO SOLAR (old)
+                          </th>
+                          <td
+                            data-bind-style="padding: 0 8px 0 14px; height: 50px; border-bottom: 1px solid #DCE6F0; white-space: nowrap; background: {{ r.bg }}; color: {{ r.ci }}"
+                            data-text="{{ r.c }}"
+                            style="
+                              padding: 0 8px 0 14px;
+                              height: 50px;
+                              border-bottom: 1px solid #dce6f0;
+                              white-space: nowrap;
+                              background: #fef4e4;
+                              color: #a35f00;
+                            "
+                          >
+                            blank
+                          </td>
+                          <td
+                            data-bind-style="padding: 0 8px 0 14px; height: 50px; border-bottom: 1px solid #DCE6F0; white-space: nowrap; background: {{ r.bg }}"
+                            data-text="{{ r.v }}"
+                            style="
+                              padding: 0 8px 0 14px;
+                              height: 50px;
+                              border-bottom: 1px solid #dce6f0;
+                              white-space: nowrap;
+                              background: #fef4e4;
+                            "
+                          >
+                            18,000
+                          </td>
+                          <td
+                            data-bind-style="padding: 0 8px 0 14px; height: 50px; border-bottom: 1px solid #DCE6F0; white-space: nowrap; background: {{ r.bg }}"
+                            style="
+                              padding: 0 8px 0 14px;
+                              height: 50px;
+                              border-bottom: 1px solid #dce6f0;
+                              white-space: nowrap;
+                              background: #fef4e4;
+                            "
+                          >
+                            <span
+                              data-bind-style="background: {{ r.sb }}; color: {{ r.sc }}; border-radius: 5px; padding: {{ r.sp }}; font-weight: {{ r.sw }}"
+                              data-text="{{ r.s }}"
+                              style="
+                                background: transparent;
+                                color: #3b4e66;
+                                border-radius: 5px;
+                                padding: 3px 0;
+                                font-weight: 400;
+                              "
+                              >lost??</span
+                            >
+                          </td>
+                        </tr>
+                        <tr data-r>
+                          <th
+                            scope="row"
+                            data-bind-style="padding: 0 8px 0 14px; height: 50px; border-bottom: 1px solid #DCE6F0; white-space: nowrap; background: {{ r.bg }}; font-weight: 500"
+                            data-text="{{ r.n }}"
+                            style="
+                              padding: 0 8px 0 14px;
+                              height: 50px;
+                              border-bottom: 1px solid #dce6f0;
+                              white-space: nowrap;
+                              background: #ffffff;
+                              font-weight: 500;
+                            "
+                          >
+                            tamarind hotels
+                          </th>
+                          <td
+                            data-bind-style="padding: 0 8px 0 14px; height: 50px; border-bottom: 1px solid #DCE6F0; white-space: nowrap; background: {{ r.bg }}; color: {{ r.ci }}"
+                            data-text="{{ r.c }}"
+                            style="
+                              padding: 0 8px 0 14px;
+                              height: 50px;
+                              border-bottom: 1px solid #dce6f0;
+                              white-space: nowrap;
+                              background: #ffffff;
+                              color: #3b4e66;
+                            "
+                          >
+                            Dev
+                          </td>
+                          <td
+                            data-bind-style="padding: 0 8px 0 14px; height: 50px; border-bottom: 1px solid #DCE6F0; white-space: nowrap; background: {{ r.bg }}"
+                            data-text="{{ r.v }}"
+                            style="
+                              padding: 0 8px 0 14px;
+                              height: 50px;
+                              border-bottom: 1px solid #dce6f0;
+                              white-space: nowrap;
+                              background: #ffffff;
+                            "
+                          >
+                            31k
+                          </td>
+                          <td
+                            data-bind-style="padding: 0 8px 0 14px; height: 50px; border-bottom: 1px solid #DCE6F0; white-space: nowrap; background: {{ r.bg }}"
+                            style="
+                              padding: 0 8px 0 14px;
+                              height: 50px;
+                              border-bottom: 1px solid #dce6f0;
+                              white-space: nowrap;
+                              background: #ffffff;
+                            "
+                          >
+                            <span
+                              data-bind-style="background: {{ r.sb }}; color: {{ r.sc }}; border-radius: 5px; padding: {{ r.sp }}; font-weight: {{ r.sw }}"
+                              data-text="{{ r.s }}"
+                              style="
+                                background: transparent;
+                                color: #3b4e66;
+                                border-radius: 5px;
+                                padding: 3px 0;
+                                font-weight: 400;
+                              "
+                              >proposal sent</span
+                            >
+                          </td>
+                        </tr>
+                        <tr data-r>
+                          <th
+                            scope="row"
+                            data-bind-style="padding: 0 8px 0 14px; height: 50px; border-bottom: 1px solid #DCE6F0; white-space: nowrap; background: {{ r.bg }}; font-weight: 500"
+                            data-text="{{ r.n }}"
+                            style="
+                              padding: 0 8px 0 14px;
+                              height: 50px;
+                              border-bottom: 1px solid #dce6f0;
+                              white-space: nowrap;
+                              background: #ffffff;
+                              font-weight: 500;
+                            "
+                          >
+                            Kestrel Freight
+                          </th>
+                          <td
+                            data-bind-style="padding: 0 8px 0 14px; height: 50px; border-bottom: 1px solid #DCE6F0; white-space: nowrap; background: {{ r.bg }}; color: {{ r.ci }}"
+                            data-text="{{ r.c }}"
+                            style="
+                              padding: 0 8px 0 14px;
+                              height: 50px;
+                              border-bottom: 1px solid #dce6f0;
+                              white-space: nowrap;
+                              background: #ffffff;
+                              color: #3b4e66;
+                            "
+                          >
+                            Tomas
+                          </td>
+                          <td
+                            data-bind-style="padding: 0 8px 0 14px; height: 50px; border-bottom: 1px solid #DCE6F0; white-space: nowrap; background: {{ r.bg }}"
+                            data-text="{{ r.v }}"
+                            style="
+                              padding: 0 8px 0 14px;
+                              height: 50px;
+                              border-bottom: 1px solid #dce6f0;
+                              white-space: nowrap;
+                              background: #ffffff;
+                            "
+                          >
+                            18000
+                          </td>
+                          <td
+                            data-bind-style="padding: 0 8px 0 14px; height: 50px; border-bottom: 1px solid #DCE6F0; white-space: nowrap; background: {{ r.bg }}"
+                            style="
+                              padding: 0 8px 0 14px;
+                              height: 50px;
+                              border-bottom: 1px solid #dce6f0;
+                              white-space: nowrap;
+                              background: #ffffff;
+                            "
+                          >
+                            <span
+                              data-bind-style="background: {{ r.sb }}; color: {{ r.sc }}; border-radius: 5px; padding: {{ r.sp }}; font-weight: {{ r.sw }}"
+                              data-text="{{ r.s }}"
+                              style="
+                                background: transparent;
+                                color: #3b4e66;
+                                border-radius: 5px;
+                                padding: 3px 0;
+                                font-weight: 400;
+                              "
+                              >talking</span
+                            >
+                          </td>
+                        </tr>
+                        <tr data-r>
+                          <th
+                            scope="row"
+                            data-bind-style="padding: 0 8px 0 14px; height: 50px; border-bottom: 1px solid #DCE6F0; white-space: nowrap; background: {{ r.bg }}; font-weight: 500"
+                            data-text="{{ r.n }}"
+                            style="
+                              padding: 0 8px 0 14px;
+                              height: 50px;
+                              border-bottom: 1px solid #dce6f0;
+                              white-space: nowrap;
+                              background: #fef4e4;
+                              font-weight: 500;
+                            "
+                          >
+                            kestrel frieght
+                          </th>
+                          <td
+                            data-bind-style="padding: 0 8px 0 14px; height: 50px; border-bottom: 1px solid #DCE6F0; white-space: nowrap; background: {{ r.bg }}; color: {{ r.ci }}"
+                            data-text="{{ r.c }}"
+                            style="
+                              padding: 0 8px 0 14px;
+                              height: 50px;
+                              border-bottom: 1px solid #dce6f0;
+                              white-space: nowrap;
+                              background: #fef4e4;
+                              color: #3b4e66;
+                            "
+                          >
+                            Lena
+                          </td>
+                          <td
+                            data-bind-style="padding: 0 8px 0 14px; height: 50px; border-bottom: 1px solid #DCE6F0; white-space: nowrap; background: {{ r.bg }}"
+                            data-text="{{ r.v }}"
+                            style="
+                              padding: 0 8px 0 14px;
+                              height: 50px;
+                              border-bottom: 1px solid #dce6f0;
+                              white-space: nowrap;
+                              background: #fef4e4;
+                            "
+                          >
+                            blank
+                          </td>
+                          <td
+                            data-bind-style="padding: 0 8px 0 14px; height: 50px; border-bottom: 1px solid #DCE6F0; white-space: nowrap; background: {{ r.bg }}"
+                            style="
+                              padding: 0 8px 0 14px;
+                              height: 50px;
+                              border-bottom: 1px solid #dce6f0;
+                              white-space: nowrap;
+                              background: #fef4e4;
+                            "
+                          >
+                            <span
+                              data-bind-style="background: {{ r.sb }}; color: {{ r.sc }}; border-radius: 5px; padding: {{ r.sp }}; font-weight: {{ r.sw }}"
+                              data-text="{{ r.s }}"
+                              style="
+                                background: transparent;
+                                color: #3b4e66;
+                                border-radius: 5px;
+                                padding: 3px 0;
+                                font-weight: 400;
+                              "
+                              >talking</span
+                            >
+                          </td>
+                        </tr>
+                        <tr data-r>
+                          <th
+                            scope="row"
+                            data-bind-style="padding: 0 8px 0 14px; height: 50px; border-bottom: 1px solid #DCE6F0; white-space: nowrap; background: {{ r.bg }}; font-weight: 500"
+                            data-text="{{ r.n }}"
+                            style="
+                              padding: 0 8px 0 14px;
+                              height: 50px;
+                              border-bottom: 1px solid #dce6f0;
+                              white-space: nowrap;
+                              background: #ffffff;
+                              font-weight: 500;
+                            "
+                          >
+                            Palisade labs
+                          </th>
+                          <td
+                            data-bind-style="padding: 0 8px 0 14px; height: 50px; border-bottom: 1px solid #DCE6F0; white-space: nowrap; background: {{ r.bg }}; color: {{ r.ci }}"
+                            data-text="{{ r.c }}"
+                            style="
+                              padding: 0 8px 0 14px;
+                              height: 50px;
+                              border-bottom: 1px solid #dce6f0;
+                              white-space: nowrap;
+                              background: #ffffff;
+                              color: #a35f00;
+                            "
+                          >
+                            blank
+                          </td>
+                          <td
+                            data-bind-style="padding: 0 8px 0 14px; height: 50px; border-bottom: 1px solid #DCE6F0; white-space: nowrap; background: {{ r.bg }}"
+                            data-text="{{ r.v }}"
+                            style="
+                              padding: 0 8px 0 14px;
+                              height: 50px;
+                              border-bottom: 1px solid #dce6f0;
+                              white-space: nowrap;
+                              background: #ffffff;
+                            "
+                          >
+                            22,000
+                          </td>
+                          <td
+                            data-bind-style="padding: 0 8px 0 14px; height: 50px; border-bottom: 1px solid #DCE6F0; white-space: nowrap; background: {{ r.bg }}"
+                            style="
+                              padding: 0 8px 0 14px;
+                              height: 50px;
+                              border-bottom: 1px solid #dce6f0;
+                              white-space: nowrap;
+                              background: #ffffff;
+                            "
+                          >
+                            <span
+                              data-bind-style="background: {{ r.sb }}; color: {{ r.sc }}; border-radius: 5px; padding: {{ r.sp }}; font-weight: {{ r.sw }}"
+                              data-text="{{ r.s }}"
+                              style="
+                                background: transparent;
+                                color: #3b4e66;
+                                border-radius: 5px;
+                                padding: 3px 0;
+                                font-weight: 400;
+                              "
+                              >contract</span
+                            >
+                          </td>
+                        </tr>
+                        <tr data-r>
+                          <th
+                            scope="row"
+                            data-bind-style="padding: 0 8px 0 14px; height: 50px; border-bottom: 1px solid #DCE6F0; white-space: nowrap; background: {{ r.bg }}; font-weight: 500"
+                            data-text="{{ r.n }}"
+                            style="
+                              padding: 0 8px 0 14px;
+                              height: 50px;
+                              border-bottom: 1px solid #dce6f0;
+                              white-space: nowrap;
+                              background: #ffffff;
+                              font-weight: 500;
+                            "
+                          >
+                            Oru coffee
+                          </th>
+                          <td
+                            data-bind-style="padding: 0 8px 0 14px; height: 50px; border-bottom: 1px solid #DCE6F0; white-space: nowrap; background: {{ r.bg }}; color: {{ r.ci }}"
+                            data-text="{{ r.c }}"
+                            style="
+                              padding: 0 8px 0 14px;
+                              height: 50px;
+                              border-bottom: 1px solid #dce6f0;
+                              white-space: nowrap;
+                              background: #ffffff;
+                              color: #3b4e66;
+                            "
+                          >
+                            Kemi
+                          </td>
+                          <td
+                            data-bind-style="padding: 0 8px 0 14px; height: 50px; border-bottom: 1px solid #DCE6F0; white-space: nowrap; background: {{ r.bg }}"
+                            data-text="{{ r.v }}"
+                            style="
+                              padding: 0 8px 0 14px;
+                              height: 50px;
+                              border-bottom: 1px solid #dce6f0;
+                              white-space: nowrap;
+                              background: #ffffff;
+                            "
+                          >
+                            4000
+                          </td>
+                          <td
+                            data-bind-style="padding: 0 8px 0 14px; height: 50px; border-bottom: 1px solid #DCE6F0; white-space: nowrap; background: {{ r.bg }}"
+                            style="
+                              padding: 0 8px 0 14px;
+                              height: 50px;
+                              border-bottom: 1px solid #dce6f0;
+                              white-space: nowrap;
+                              background: #ffffff;
+                            "
+                          >
+                            <span
+                              data-bind-style="background: {{ r.sb }}; color: {{ r.sc }}; border-radius: 5px; padding: {{ r.sp }}; font-weight: {{ r.sw }}"
+                              data-text="{{ r.s }}"
+                              style="
+                                background: transparent;
+                                color: #3b4e66;
+                                border-radius: 5px;
+                                padding: 3px 0;
+                                font-weight: 400;
+                              "
+                              >new!</span
+                            >
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+                <div
+                  aria-live="polite"
+                  style="
+                    flex: 1 1 330px;
+                    min-width: 0;
+                    box-sizing: border-box;
+                    border-left: 1px solid #dce6f0;
+                    background: #f5fafe;
+                    padding: 20px;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 12px;
+                  "
+                >
+                  <h2 style="margin: 0 0 4px; font-size: 21px; font-weight: 500" data-text="{{ panelTitle }}">
+                    Grownue found 3 things
+                  </h2>
+                  <template data-for="{{ fixes }}" data-as="f"
+                    ><button
+                      type="button"
+                      data-on-click="{{ f.flip }}"
+                      data-bind-aria-pressed="{{ f.on }}"
+                      data-bind-style="border: 0; cursor: pointer; text-align: left; width: 100%; background: #FFFFFF; box-shadow: {{ f.ring }}; border-radius: 12px; padding: 14px 15px; display: grid; grid-template-columns: 24px 1fr; gap: 12px"
+                    >
+                      <span
+                        aria-hidden="true"
+                        data-bind-style="width: 22px; height: 22px; border-radius: 6px; background: {{ f.box }}; box-shadow: inset 0 0 0 1.500px {{ f.line }}; display: flex; align-items: center; justify-content: center"
+                        ><svg
+                          width="14"
+                          height="14"
+                          viewBox="0 0 16 16"
+                          fill="none"
+                          stroke="#FFFFFF"
+                          stroke-width="2.600"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <path d="M3 8.500 6.500 12 13 4.500"></path></svg></span
+                      ><span
+                        ><strong style="font-weight: 600" data-text="{{ f.t }}"></strong><br /><span
+                          style="color: #44566c"
+                          data-text="{{ f.d }}"
+                        ></span
+                      ></span></button></template
+                  ><button
+                    type="button"
+                    data-on-click="{{ f.flip }}"
+                    data-bind-aria-pressed="{{ f.on }}"
+                    data-bind-style="border: 0; cursor: pointer; text-align: left; width: 100%; background: #FFFFFF; box-shadow: {{ f.ring }}; border-radius: 12px; padding: 14px 15px; display: grid; grid-template-columns: 24px 1fr; gap: 12px"
+                    data-r
+                    aria-pressed="false"
+                    style="
+                      border: 0;
+                      cursor: pointer;
+                      text-align: left;
+                      width: 100%;
+                      background: #ffffff;
+                      box-shadow: 0 0 0 1px #cbdae8;
+                      border-radius: 12px;
+                      padding: 14px 15px;
+                      display: grid;
+                      grid-template-columns: 24px 1fr;
+                      gap: 12px;
+                    "
+                  >
+                    <span
+                      aria-hidden="true"
+                      data-bind-style="width: 22px; height: 22px; border-radius: 6px; background: {{ f.box }}; box-shadow: inset 0 0 0 1.500px {{ f.line }}; display: flex; align-items: center; justify-content: center"
+                      style="
+                        width: 22px;
+                        height: 22px;
+                        border-radius: 6px;
+                        background: #ffffff;
+                        box-shadow: inset 0 0 0 1.5px #7589a0;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                      "
+                      ><svg
+                        width="14"
+                        height="14"
+                        viewBox="0 0 16 16"
+                        fill="none"
+                        stroke="#FFFFFF"
+                        stroke-width="2.600"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path d="M3 8.500 6.500 12 13 4.500"></path></svg></span
+                    ><span
+                      ><strong style="font-weight: 600" data-text="{{ f.t }}">Merge 3 duplicates</strong><br /><span
+                        style="color: #44566c"
+                        data-text="{{ f.d }}"
+                        >Juno Solar and Kestrel Freight appear more than once.</span
+                      ></span
+                    ></button
+                  ><button
+                    type="button"
+                    data-on-click="{{ f.flip }}"
+                    data-bind-aria-pressed="{{ f.on }}"
+                    data-bind-style="border: 0; cursor: pointer; text-align: left; width: 100%; background: #FFFFFF; box-shadow: {{ f.ring }}; border-radius: 12px; padding: 14px 15px; display: grid; grid-template-columns: 24px 1fr; gap: 12px"
+                    data-r
+                    aria-pressed="false"
+                    style="
+                      border: 0;
+                      cursor: pointer;
+                      text-align: left;
+                      width: 100%;
+                      background: #ffffff;
+                      box-shadow: 0 0 0 1px #cbdae8;
+                      border-radius: 12px;
+                      padding: 14px 15px;
+                      display: grid;
+                      grid-template-columns: 24px 1fr;
+                      gap: 12px;
+                    "
+                  >
+                    <span
+                      aria-hidden="true"
+                      data-bind-style="width: 22px; height: 22px; border-radius: 6px; background: {{ f.box }}; box-shadow: inset 0 0 0 1.500px {{ f.line }}; display: flex; align-items: center; justify-content: center"
+                      style="
+                        width: 22px;
+                        height: 22px;
+                        border-radius: 6px;
+                        background: #ffffff;
+                        box-shadow: inset 0 0 0 1.5px #7589a0;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                      "
+                      ><svg
+                        width="14"
+                        height="14"
+                        viewBox="0 0 16 16"
+                        fill="none"
+                        stroke="#FFFFFF"
+                        stroke-width="2.600"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path d="M3 8.500 6.500 12 13 4.500"></path></svg></span
+                    ><span
+                      ><strong style="font-weight: 600" data-text="{{ f.t }}">Fill 1 missing contact</strong><br /><span
+                        style="color: #44566c"
+                        data-text="{{ f.d }}"
+                        >Palisade Labs has no name. We found Omar in your inbox.</span
+                      ></span
+                    ></button
+                  ><button
+                    type="button"
+                    data-on-click="{{ f.flip }}"
+                    data-bind-aria-pressed="{{ f.on }}"
+                    data-bind-style="border: 0; cursor: pointer; text-align: left; width: 100%; background: #FFFFFF; box-shadow: {{ f.ring }}; border-radius: 12px; padding: 14px 15px; display: grid; grid-template-columns: 24px 1fr; gap: 12px"
+                    data-r
+                    aria-pressed="false"
+                    style="
+                      border: 0;
+                      cursor: pointer;
+                      text-align: left;
+                      width: 100%;
+                      background: #ffffff;
+                      box-shadow: 0 0 0 1px #cbdae8;
+                      border-radius: 12px;
+                      padding: 14px 15px;
+                      display: grid;
+                      grid-template-columns: 24px 1fr;
+                      gap: 12px;
+                    "
+                  >
+                    <span
+                      aria-hidden="true"
+                      data-bind-style="width: 22px; height: 22px; border-radius: 6px; background: {{ f.box }}; box-shadow: inset 0 0 0 1.500px {{ f.line }}; display: flex; align-items: center; justify-content: center"
+                      style="
+                        width: 22px;
+                        height: 22px;
+                        border-radius: 6px;
+                        background: #ffffff;
+                        box-shadow: inset 0 0 0 1.5px #7589a0;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                      "
+                      ><svg
+                        width="14"
+                        height="14"
+                        viewBox="0 0 16 16"
+                        fill="none"
+                        stroke="#FFFFFF"
+                        stroke-width="2.600"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path d="M3 8.500 6.500 12 13 4.500"></path></svg></span
+                    ><span
+                      ><strong style="font-weight: 600" data-text="{{ f.t }}">Tidy values and stages</strong><br /><span
+                        style="color: #44566c"
+                        data-text="{{ f.d }}"
+                        >“24000” and “$24k” become $24,000. “warm” becomes Qualified.</span
+                      ></span
+                    ></button
+                  ><button
+                    type="button"
+                    data-on-click="{{ all }}"
+                    data-bind-style="margin-top: auto; border: 0; cursor: pointer; border-radius: 10px; min-height: 48px; background: {{ allBg }}; color: {{ allInk }}; box-shadow: inset 0 0 0 1px {{ allLine }}; font-weight: 500; font-size: 16px"
+                    data-text="{{ allText }}"
+                    style="
+                      margin-top: auto;
+                      border: 0;
+                      cursor: pointer;
+                      border-radius: 10px;
+                      min-height: 48px;
+                      background: #0176d3;
+                      color: #ffffff;
+                      box-shadow: inset 0 0 0 1px #0176d3;
+                      font-weight: 500;
+                      font-size: 16px;
+                    "
+                  >
+                    Approve all three
+                  </button>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+        <div
+          style="
+            max-width: 1240px;
+            box-sizing: border-box;
+            margin: 0 auto;
+            border-left: 1px solid #dce6f0;
+            border-right: 1px solid #dce6f0;
+          "
+        >
+          <div
+            style="
+              border-top: 1px solid #dce6f0;
+              padding: clamp(56px, 6vw, 88px) clamp(20px, 3.2vw, 40px) 44px;
+              display: flex;
+              flex-wrap: wrap;
+              gap: 18px 64px;
+              align-items: flex-end;
+              justify-content: space-between;
+            "
+          >
+            <h2
+              style="
+                margin: 0;
+                font-weight: 400;
+                font-size: clamp(35px, 4vw, 58px);
+                line-height: 1.08;
+                letter-spacing: -0.022em;
+                text-wrap: balance;
+                flex: 1 1 520px;
+                max-width: 17ch;
+              "
+            >
+              Get up and running in four simple steps
+            </h2>
+            <p style="margin: 0; flex: 0 1 400px; font-size: 18px; line-height: 1.5; color: #44566c">
+              Keep selling while you switch. Your current system stays live until your team is ready.
+            </p>
+          </div>
+          <ol
+            style="
+              margin: 0;
+              padding: 0;
+              list-style: none;
+              border-top: 1px solid #dce6f0;
+              display: grid;
+              grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+              gap: 1px;
+              background: #dce6f0;
+            "
+          >
+            <li style="background: #ffffff; padding: clamp(20px, 3.2vw, 40px); display: flex; flex-direction: column">
+              <span
+                aria-hidden="true"
+                style="
+                  width: 44px;
+                  height: 44px;
+                  border-radius: 22px;
+                  background: #cfe9fe;
+                  color: #0b5cab;
+                  font-family: Outfit, sans-serif;
+                  font-size: 21px;
+                  font-weight: 500;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                "
+                >1</span
+              >
+              <h3 style="margin: 26px 0 6px; font-size: 22px; font-weight: 500">Connect your data</h3>
+              <p style="margin: 0 0 26px; color: #44566c">Upload a spreadsheet, or connect your CRM or inbox.</p>
+              <p
+                style="
+                  margin: auto 0 0;
+                  padding-top: 14px;
+                  border-top: 1px solid #dce6f0;
+                  font-size: 15px;
+                  font-weight: 500;
+                "
+              >
+                [TIME: first call]
+              </p>
+            </li>
+            <li style="background: #ffffff; padding: clamp(20px, 3.2vw, 40px); display: flex; flex-direction: column">
+              <span
+                aria-hidden="true"
+                style="
+                  width: 44px;
+                  height: 44px;
+                  border-radius: 22px;
+                  background: #cfe9fe;
+                  color: #0b5cab;
+                  font-family: Outfit, sans-serif;
+                  font-size: 21px;
+                  font-weight: 500;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                "
+                >2</span
+              >
+              <h3 style="margin: 26px 0 6px; font-size: 22px; font-weight: 500">Review the results</h3>
+              <p style="margin: 0 0 26px; color: #44566c">
+                We import everything and flag what needs attention. You approve it.
+              </p>
+              <p
+                style="
+                  margin: auto 0 0;
+                  padding-top: 14px;
+                  border-top: 1px solid #dce6f0;
+                  font-size: 15px;
+                  font-weight: 500;
+                "
+              >
+                [TIME: import and review]
+              </p>
+            </li>
+            <li style="background: #ffffff; padding: clamp(20px, 3.2vw, 40px); display: flex; flex-direction: column">
+              <span
+                aria-hidden="true"
+                style="
+                  width: 44px;
+                  height: 44px;
+                  border-radius: 22px;
+                  background: #cfe9fe;
+                  color: #0b5cab;
+                  font-family: Outfit, sans-serif;
+                  font-size: 21px;
+                  font-weight: 500;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                "
+                >3</span
+              >
+              <h3 style="margin: 26px 0 6px; font-size: 22px; font-weight: 500">Try it as a team</h3>
+              <p style="margin: 0 0 26px; color: #44566c">
+                Use both systems side by side, with every change kept in sync.
+              </p>
+              <p
+                style="
+                  margin: auto 0 0;
+                  padding-top: 14px;
+                  border-top: 1px solid #dce6f0;
+                  font-size: 15px;
+                  font-weight: 500;
+                "
+              >
+                [TIME: trial period]
+              </p>
+            </li>
+            <li style="background: #ffffff; padding: clamp(20px, 3.2vw, 40px); display: flex; flex-direction: column">
+              <span
+                aria-hidden="true"
+                style="
+                  width: 44px;
+                  height: 44px;
+                  border-radius: 22px;
+                  background: #cfe9fe;
+                  color: #0b5cab;
+                  font-family: Outfit, sans-serif;
+                  font-size: 21px;
+                  font-weight: 500;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                "
+                >4</span
+              >
+              <h3 style="margin: 26px 0 6px; font-size: 22px; font-weight: 500">Go live</h3>
+              <p style="margin: 0 0 26px; color: #44566c">
+                Make the move when it suits you, and keep a full export of your old data.
+              </p>
+              <p
+                style="
+                  margin: auto 0 0;
+                  padding-top: 14px;
+                  border-top: 1px solid #dce6f0;
+                  font-size: 15px;
+                  font-weight: 500;
+                "
+              >
+                When you’re ready
+              </p>
+            </li>
+          </ol>
+          <section
+            id="sync"
+            style="
+              border-top: 1px solid #dce6f0;
+              display: grid;
+              grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr));
+              gap: 1px;
+              background: #dce6f0;
+            "
+          >
+            <div
+              style="
+                background: #ffffff;
+                padding: clamp(20px, 3.2vw, 40px);
+                padding-top: clamp(44px, 5vw, 72px);
+                padding-bottom: clamp(36px, 5vw, 72px);
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+              "
+            >
+              <h2
+                style="
+                  margin: 0;
+                  font-weight: 400;
+                  font-size: clamp(35px, 4vw, 58px);
+                  line-height: 1.08;
+                  letter-spacing: -0.022em;
+                  text-wrap: balance;
+                "
+              >
+                Keep every system in sync
+              </h2>
+              <p style="margin: 18px 0 0; font-size: 18px; color: #44566c; max-width: 42ch">
+                No double entry. No missed updates. Change a deal in one place and see it in both.
+              </p>
+            </div>
+            <div style="background: #ffffff; padding: clamp(20px, 3.2vw, 40px)">
+              <div
+                style="
+                  border-radius: 18px;
+                  background: linear-gradient(180deg, #0176d3, #90d0fe);
+                  padding: clamp(18px, 3vw, 40px);
+                  min-height: 400px;
+                  box-sizing: border-box;
+                  display: flex;
+                  flex-direction: column;
+                  justify-content: center;
+                  gap: 16px;
+                "
+              >
+                <div style="display: flex; flex-wrap: wrap; gap: 14px">
+                  <div
+                    style="
+                      flex: 1 1 200px;
+                      min-width: 0;
+                      background: #ffffff;
+                      color: #032d60;
+                      border-radius: 14px;
+                      padding: 20px;
+                      box-shadow: 0 18px 40px -18px rgba(3, 45, 96, 0.5);
+                    "
+                  >
+                    <p style="margin: 0 0 14px; color: #44566c; font-size: 15px">Your current CRM</p>
+                    <strong style="font-weight: 600; font-size: 18px">Palisade Labs</strong>
+                    <div style="margin-top: 12px; font-size: 15px">
+                      <div
+                        style="
+                          display: flex;
+                          justify-content: space-between;
+                          gap: 10px;
+                          padding: 10px 0;
+                          border-top: 1px solid #dce6f0;
+                        "
+                      >
+                        <span style="color: #44566c">Value</span><span>$22,000</span>
+                      </div>
+                      <div
+                        style="
+                          display: flex;
+                          justify-content: space-between;
+                          align-items: center;
+                          gap: 10px;
+                          padding: 10px 0 0;
+                          border-top: 1px solid #dce6f0;
+                        "
+                      >
+                        <span style="color: #44566c">Stage</span
+                        ><span
+                          data-bind-style="background: {{ sync.b }}; color: {{ sync.c }}; border-radius: 5px; padding: 3px 9px; font-weight: 500"
+                          data-text="{{ sync.s }}"
+                          style="
+                            background: #cfe9fe;
+                            color: #0b5cab;
+                            border-radius: 5px;
+                            padding: 3px 9px;
+                            font-weight: 500;
+                          "
+                          >Qualified</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    style="
+                      flex: 1 1 200px;
+                      min-width: 0;
+                      background: #032d60;
+                      color: #ffffff;
+                      border-radius: 14px;
+                      padding: 20px;
+                      box-shadow: 0 18px 40px -18px rgba(3, 45, 96, 0.5);
+                    "
+                  >
+                    <p style="margin: 0 0 14px; color: #cfe9fe; font-size: 15px">Grownue</p>
+                    <strong style="font-weight: 600; font-size: 18px">Palisade Labs</strong>
+                    <div style="margin-top: 12px; font-size: 15px">
+                      <div
+                        style="
+                          display: flex;
+                          justify-content: space-between;
+                          gap: 10px;
+                          padding: 10px 0;
+                          border-top: 1px solid #0b5cab;
+                        "
+                      >
+                        <span style="color: #cfe9fe">Value</span><span>$22,000</span>
+                      </div>
+                      <div
+                        style="
+                          display: flex;
+                          justify-content: space-between;
+                          align-items: center;
+                          gap: 10px;
+                          padding: 10px 0 0;
+                          border-top: 1px solid #0b5cab;
+                        "
+                      >
+                        <span style="color: #cfe9fe">Stage</span
+                        ><span
+                          data-bind-style="background: {{ sync.b }}; color: {{ sync.c }}; border-radius: 5px; padding: 3px 9px; font-weight: 500"
+                          data-text="{{ sync.s }}"
+                          style="
+                            background: #cfe9fe;
+                            color: #0b5cab;
+                            border-radius: 5px;
+                            padding: 3px 9px;
+                            font-weight: 500;
+                          "
+                          >Qualified</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  style="
+                    background: #ffffff;
+                    border-radius: 14px;
+                    box-shadow:
+                      0 0 0 1px rgba(3, 45, 96, 0.06),
+                      0 18px 40px -18px rgba(3, 45, 96, 0.5);
+                    padding: 16px 18px;
+                    display: flex;
+                    flex-wrap: wrap;
+                    gap: 12px;
+                    align-items: center;
+                    justify-content: space-between;
+                  "
+                >
+                  <span aria-live="polite" style="flex: 1 1 180px; font-size: 15px" data-text="{{ sync.note }}"
+                    >Both show the same stage.</span
+                  ><button
+                    type="button"
+                    data-on-click="{{ sync.go }}"
+                    style="
+                      border: 0;
+                      cursor: pointer;
+                      border-radius: 9px;
+                      background: #0176d3;
+                      color: #ffffff;
+                      min-height: 44px;
+                      padding: 0 16px;
+                      font-weight: 500;
+                    "
+                    data-text="{{ sync.btn }}"
+                  >
+                    Move to proposal
+                  </button>
+                </div>
+              </div>
+            </div>
+          </section>
+          <div
+            style="
+              border-top: 1px solid #dce6f0;
+              padding: clamp(56px, 6vw, 88px) clamp(20px, 3.2vw, 40px) 44px;
+              display: flex;
+              flex-wrap: wrap;
+              gap: 18px 64px;
+              align-items: flex-end;
+              justify-content: space-between;
+            "
+          >
+            <h2
+              style="
+                margin: 0;
+                font-weight: 400;
+                font-size: clamp(35px, 4vw, 58px);
+                line-height: 1.08;
+                letter-spacing: -0.022em;
+                text-wrap: balance;
+                flex: 1 1 520px;
+                max-width: 16ch;
+              "
+            >
+              Bring everything that matters
+            </h2>
+            <p style="margin: 0; flex: 0 1 400px; font-size: 18px; line-height: 1.5; color: #44566c">
+              Get clear answers before you commit. If something can’t move across, we’ll tell you upfront.
+            </p>
+          </div>
+          <div
+            style="padding: clamp(20px, 3.2vw, 40px); padding-top: 0; overflow-x: auto"
+            role="region"
+            aria-label="What moves across"
+            tabindex="0"
+          >
+            <table class="t" style="width: 100%; min-width: 680px; text-align: left">
+              <thead>
+                <tr>
+                  <th
+                    scope="col"
+                    style="width: 36%; padding: 14px 16px 14px 0; font-weight: 600; border-bottom: 1px solid #032d60"
+                  >
+                    Your data
+                  </th>
+                  <th
+                    scope="col"
+                    style="width: 32%; padding: 14px 16px 14px 0; font-weight: 600; border-bottom: 1px solid #032d60"
+                  >
+                    From a spreadsheet
+                  </th>
+                  <th
+                    scope="col"
+                    style="width: 32%; padding: 14px 16px 14px 0; font-weight: 600; border-bottom: 1px solid #032d60"
+                  >
+                    From another CRM
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row" style="padding: 16px 16px 16px 0; font-weight: 500; border-bottom: 1px solid #dce6f0">
+                    Companies and contacts
+                  </th>
+                  <td style="padding: 16px 16px 16px 0; border-bottom: 1px solid #dce6f0">
+                    <span style="display: flex; align-items: center; gap: 8px"
+                      ><svg
+                        width="18"
+                        height="18"
+                        viewBox="0 0 16 16"
+                        fill="none"
+                        stroke="#1E6B3A"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                        style="flex: none"
+                      >
+                        <path d="M3 8.500 6.500 12 13 4.500"></path></svg
+                      >Yes</span
+                    >
+                  </td>
+                  <td style="padding: 16px 16px 16px 0; border-bottom: 1px solid #dce6f0">
+                    <span style="display: flex; align-items: center; gap: 8px"
+                      ><svg
+                        width="18"
+                        height="18"
+                        viewBox="0 0 16 16"
+                        fill="none"
+                        stroke="#1E6B3A"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                        style="flex: none"
+                      >
+                        <path d="M3 8.500 6.500 12 13 4.500"></path></svg
+                      >Yes</span
+                    >
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row" style="padding: 16px 16px 16px 0; font-weight: 500; border-bottom: 1px solid #dce6f0">
+                    Deals, values and stages
+                  </th>
+                  <td style="padding: 16px 16px 16px 0; border-bottom: 1px solid #dce6f0">
+                    <span style="display: flex; align-items: center; gap: 8px"
+                      ><svg
+                        width="18"
+                        height="18"
+                        viewBox="0 0 16 16"
+                        fill="none"
+                        stroke="#1E6B3A"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                        style="flex: none"
+                      >
+                        <path d="M3 8.500 6.500 12 13 4.500"></path></svg
+                      >Yes</span
+                    >
+                  </td>
+                  <td style="padding: 16px 16px 16px 0; border-bottom: 1px solid #dce6f0">
+                    <span style="display: flex; align-items: center; gap: 8px"
+                      ><svg
+                        width="18"
+                        height="18"
+                        viewBox="0 0 16 16"
+                        fill="none"
+                        stroke="#1E6B3A"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                        style="flex: none"
+                      >
+                        <path d="M3 8.500 6.500 12 13 4.500"></path></svg
+                      >Yes</span
+                    >
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row" style="padding: 16px 16px 16px 0; font-weight: 500; border-bottom: 1px solid #dce6f0">
+                    Notes and history
+                  </th>
+                  <td style="padding: 16px 16px 16px 0; border-bottom: 1px solid #dce6f0">
+                    <span style="display: flex; align-items: center; gap: 8px"
+                      ><svg
+                        width="18"
+                        height="18"
+                        viewBox="0 0 16 16"
+                        fill="none"
+                        stroke="#1E6B3A"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                        style="flex: none"
+                      >
+                        <path d="M3 8.500 6.500 12 13 4.500"></path></svg
+                      >Yes</span
+                    >
+                  </td>
+                  <td style="padding: 16px 16px 16px 0; border-bottom: 1px solid #dce6f0">
+                    <span style="display: flex; align-items: center; gap: 8px"
+                      ><svg
+                        width="18"
+                        height="18"
+                        viewBox="0 0 16 16"
+                        fill="none"
+                        stroke="#1E6B3A"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                        style="flex: none"
+                      >
+                        <path d="M3 8.500 6.500 12 13 4.500"></path></svg
+                      >Yes</span
+                    >
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row" style="padding: 16px 16px 16px 0; font-weight: 500; border-bottom: 1px solid #dce6f0">
+                    Custom fields and columns
+                  </th>
+                  <td style="padding: 16px 16px 16px 0; border-bottom: 1px solid #dce6f0">On Team and Company plans</td>
+                  <td style="padding: 16px 16px 16px 0; border-bottom: 1px solid #dce6f0">On Team and Company plans</td>
+                </tr>
+                <tr>
+                  <th scope="row" style="padding: 16px 16px 16px 0; font-weight: 500; border-bottom: 1px solid #dce6f0">
+                    Past emails and meetings
+                  </th>
+                  <td style="padding: 16px 16px 16px 0; border-bottom: 1px solid #dce6f0">
+                    From your inbox and calendar
+                  </td>
+                  <td style="padding: 16px 16px 16px 0; border-bottom: 1px solid #dce6f0">
+                    From your inbox and calendar
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row" style="padding: 16px 16px 16px 0; font-weight: 500; border-bottom: 1px solid #dce6f0">
+                    Files and attachments
+                  </th>
+                  <td style="padding: 16px 16px 16px 0; border-bottom: 1px solid #dce6f0">[CONFIRM]</td>
+                  <td style="padding: 16px 16px 16px 0; border-bottom: 1px solid #dce6f0">[CONFIRM]</td>
+                </tr>
+                <tr>
+                  <th scope="row" style="padding: 16px 16px 16px 0; font-weight: 500; border-bottom: 1px solid #dce6f0">
+                    Automations and workflows
+                  </th>
+                  <td style="padding: 16px 16px 16px 0; border-bottom: 1px solid #dce6f0">None to move</td>
+                  <td style="padding: 16px 16px 16px 0; border-bottom: 1px solid #dce6f0">[CONFIRM]</td>
+                </tr>
+              </tbody>
+            </table>
+            <p style="margin: 24px 0 0; color: #44566c">Switch from: [LIST THE CRMS YOU SUPPORT]</p>
+          </div>
+          <div
+            style="
+              border-top: 1px solid #dce6f0;
+              padding: clamp(20px, 3.2vw, 40px);
+              padding-top: clamp(56px, 6vw, 88px);
+              padding-bottom: clamp(56px, 6vw, 88px);
+              display: grid;
+              grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr));
+              gap: 32px 80px;
+              align-items: start;
+            "
+          >
+            <h2
+              style="
+                margin: 0;
+                font-weight: 400;
+                font-size: clamp(35px, 4vw, 58px);
+                line-height: 1.08;
+                letter-spacing: -0.022em;
+                text-wrap: balance;
+              "
+            >
+              Frequently asked questions
+            </h2>
+            <div style="border-top: 1px solid #dce6f0">
+              <details open="" style="border-bottom: 1px solid #dce6f0">
+                <summary
+                  style="
+                    padding: 20px 0;
+                    font-size: 19px;
+                    font-weight: 500;
+                    letter-spacing: -0.02em;
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                    gap: 16px;
+                  "
+                >
+                  <h3 style="margin: 0; font: inherit; letter-spacing: inherit">Will I lose any data?</h3>
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    stroke="#44566C"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                    style="flex: none"
+                  >
+                    <path d="M8 3v10M3 8h10"></path>
+                  </svg>
+                </summary>
+                <p style="margin: 0 0 22px; max-width: 58ch; color: #2e4560">
+                  No. Your current system stays exactly as it is. We copy your data, show you the results and save
+                  nothing in Grownue until you approve it.
+                </p>
+              </details>
+              <details style="border-bottom: 1px solid #dce6f0">
+                <summary
+                  style="
+                    padding: 20px 0;
+                    font-size: 19px;
+                    font-weight: 500;
+                    letter-spacing: -0.02em;
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                    gap: 16px;
+                  "
+                >
+                  <h3 style="margin: 0; font: inherit; letter-spacing: inherit">How much work is it for my team?</h3>
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    stroke="#44566C"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                    style="flex: none"
+                  >
+                    <path d="M8 3v10M3 8h10"></path>
+                  </svg>
+                </summary>
+                <p style="margin: 0 0 22px; max-width: 58ch; color: #2e4560">
+                  Very little. Connect your data and review the results. Grownue takes care of the copying, matching and
+                  clean-up. [CONFIRM: what is included in each plan]
+                </p>
+              </details>
+              <details style="border-bottom: 1px solid #dce6f0">
+                <summary
+                  style="
+                    padding: 20px 0;
+                    font-size: 19px;
+                    font-weight: 500;
+                    letter-spacing: -0.02em;
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                    gap: 16px;
+                  "
+                >
+                  <h3 style="margin: 0; font: inherit; letter-spacing: inherit">What if Grownue isn’t right for us?</h3>
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    stroke="#44566C"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                    style="flex: none"
+                  >
+                    <path d="M8 3v10M3 8h10"></path>
+                  </svg>
+                </summary>
+                <p style="margin: 0 0 22px; max-width: 58ch; color: #2e4560">
+                  You can stop at any point while you try it. [CONFIRM: trial length] If you connected a CRM, both
+                  systems stay in sync, so your current CRM will have everything you added.
+                </p>
+              </details>
+              <details style="border-bottom: 1px solid #dce6f0">
+                <summary
+                  style="
+                    padding: 20px 0;
+                    font-size: 19px;
+                    font-weight: 500;
+                    letter-spacing: -0.02em;
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                    gap: 16px;
+                  "
+                >
+                  <h3 style="margin: 0; font: inherit; letter-spacing: inherit">How long does it take to switch?</h3>
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    stroke="#44566C"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                    style="flex: none"
+                  >
+                    <path d="M8 3v10M3 8h10"></path>
+                  </svg>
+                </summary>
+                <p style="margin: 0 0 22px; max-width: 58ch; color: #2e4560">
+                  [CONFIRM: typical time for a small team, and for a larger one]
+                </p>
+              </details>
+            </div>
+          </div>
+        </div>
+        <section
+          style="
+            background: linear-gradient(120deg, #032d60 0%, #0b5cab 48%, #0d9dda 78%, #90d0fe 100%);
+            color: #ffffff;
+          "
+        >
+          <div
+            style="
+              max-width: 1240px;
+              box-sizing: border-box;
+              margin: 0 auto;
+              padding: clamp(64px, 7vw, 100px) 24px;
+              display: grid;
+              grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr));
+              gap: 48px 72px;
+              align-items: center;
+            "
+          >
+            <div>
+              <h2
+                style="
+                  margin: 0;
+                  font-weight: 400;
+                  font-size: clamp(42px, 4.8vw, 68px);
+                  line-height: 1.04;
+                  letter-spacing: -0.028em;
+                  text-wrap: balance;
+                  max-width: 13ch;
+                "
+              >
+                Leave your old CRM, not your history
+              </h2>
+              <p style="margin: 22px 0 30px; font-size: 19px; line-height: 1.5; max-width: 40ch">
+                Show us what you use today. We’ll plan your move together, before you change anything.
+              </p>
+              <a
+                href="demo.html"
+                style="
+                  background: #ffffff;
+                  color: #032d60;
+                  text-decoration: none;
+                  border-radius: 10px;
+                  height: 54px;
+                  padding: 0 22px;
+                  display: inline-flex;
+                  align-items: center;
+                  font-weight: 500;
+                  font-size: 16px;
+                  white-space: nowrap;
+                "
+                >Plan your switch</a
+              >
+            </div>
+            <div
+              style="
+                background: #ffffff;
+                border-radius: 14px;
+                box-shadow:
+                  0 0 0 1px rgba(3, 45, 96, 0.06),
+                  0 18px 40px -18px rgba(3, 45, 96, 0.5);
+                color: #032d60;
+                padding: 26px;
+                font-size: 16px;
+                line-height: 1.4;
+              "
+            >
+              <h3 style="margin: 0 0 16px; font-size: 23px; font-weight: 500">Coming with you</h3>
+              <ul style="list-style: none; margin: 0; padding: 0">
+                <li
+                  style="display: flex; align-items: center; gap: 14px; padding: 15px 0; border-top: 1px solid #dce6f0"
+                >
+                  <span
+                    aria-hidden="true"
+                    style="
+                      flex: none;
+                      width: 40px;
+                      height: 40px;
+                      border-radius: 11px;
+                      background: #d9f5e0;
+                      display: flex;
+                      align-items: center;
+                      justify-content: center;
+                    "
+                    ><svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 16 16"
+                      fill="none"
+                      stroke="#1E6B3A"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                      style="flex: none"
+                    >
+                      <path d="M3 8.500 6.500 12 13 4.500"></path></svg></span
+                  ><span style="flex: 1"
+                    ><strong style="font-weight: 600">Contacts and companies</strong><br /><span style="color: #44566c"
+                      >With duplicates flagged for you</span
+                    ></span
+                  ><span style="font-weight: 500; text-align: right; color: #1e6b3a">Matched</span>
+                </li>
+                <li
+                  style="display: flex; align-items: center; gap: 14px; padding: 15px 0; border-top: 1px solid #dce6f0"
+                >
+                  <span
+                    aria-hidden="true"
+                    style="
+                      flex: none;
+                      width: 40px;
+                      height: 40px;
+                      border-radius: 11px;
+                      background: #d9f5e0;
+                      display: flex;
+                      align-items: center;
+                      justify-content: center;
+                    "
+                    ><svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 16 16"
+                      fill="none"
+                      stroke="#1E6B3A"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                      style="flex: none"
+                    >
+                      <path d="M3 8.500 6.500 12 13 4.500"></path></svg></span
+                  ><span style="flex: 1"
+                    ><strong style="font-weight: 600">Deals and stages</strong><br /><span style="color: #44566c"
+                      >In the order your team knows</span
+                    ></span
+                  ><span style="font-weight: 500; text-align: right; color: #1e6b3a">Matched</span>
+                </li>
+                <li
+                  style="display: flex; align-items: center; gap: 14px; padding: 15px 0; border-top: 1px solid #dce6f0"
+                >
+                  <span
+                    aria-hidden="true"
+                    style="
+                      flex: none;
+                      width: 40px;
+                      height: 40px;
+                      border-radius: 11px;
+                      background: #d9f5e0;
+                      display: flex;
+                      align-items: center;
+                      justify-content: center;
+                    "
+                    ><svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 16 16"
+                      fill="none"
+                      stroke="#1E6B3A"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                      style="flex: none"
+                    >
+                      <path d="M3 8.500 6.500 12 13 4.500"></path></svg></span
+                  ><span style="flex: 1"
+                    ><strong style="font-weight: 600">Notes and conversations</strong><br /><span style="color: #44566c"
+                      >On the right customer record</span
+                    ></span
+                  ><span style="font-weight: 500; text-align: right; color: #1e6b3a">Matched</span>
+                </li>
+                <li
+                  style="display: flex; align-items: center; gap: 14px; padding: 15px 0; border-top: 1px solid #dce6f0"
+                >
+                  <span
+                    aria-hidden="true"
+                    style="
+                      flex: none;
+                      width: 40px;
+                      height: 40px;
+                      border-radius: 11px;
+                      background: #cfe9fe;
+                      display: flex;
+                      align-items: center;
+                      justify-content: center;
+                    "
+                    ><svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 16 16"
+                      fill="none"
+                      stroke="#0B5CAB"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                      style="flex: none"
+                    >
+                      <path d="M8 2v4M8 10v4M2 8h4M10 8h4"></path></svg></span
+                  ><span style="flex: 1"
+                    ><strong style="font-weight: 600">Your approval</strong><br /><span style="color: #44566c"
+                      >Nothing is saved until you say yes</span
+                    ></span
+                  ><span style="font-weight: 500; text-align: right">Your turn</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer style="background: #ffffff; color: #032d60">
+        <div
+          style="max-width: 1240px; box-sizing: border-box; margin: 0 auto; padding: 64px 24px 36px; font-size: 16px"
+        >
+          <div style="display: flex; flex-wrap: wrap; gap: 40px 64px">
+            <div style="flex: 1 1 280px">
+              <span
+                style="
+                  display: flex;
+                  align-items: center;
+                  gap: 10px;
+                  font-weight: 600;
+                  font-size: 20px;
+                  letter-spacing: -0.02em;
+                  font-family: Outfit, sans-serif;
+                "
+                ><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true">
+                  <rect width="32" height="32" rx="8" fill="#032D60"></rect>
+                  <path
+                    d="M7 21.500h6l4-7h8"
+                    fill="none"
+                    stroke="#FFFFFF"
+                    stroke-width="2.600"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                  ></path>
+                  <circle cx="7.500" cy="21.500" r="3" fill="#FFFFFF"></circle>
+                  <circle cx="24.500" cy="14.500" r="4" fill="#1AB9FF"></circle></svg
+                >grownue</span
+              >
+              <p style="margin: 16px 0 0; max-width: 32ch; line-height: 1.5; color: #44566c">
+                Grownue is an AI-powered CRM that logs conversations, spots deals at risk and drafts your follow-ups.
+              </p>
+            </div>
+            <nav aria-label="Footer" style="flex: 0 1 150px">
+              <h2 style="margin: 0; font-size: 17px; font-weight: 500">Explore</h2>
+              <ul style="list-style: none; margin: 8px 0 0; padding: 0">
+                <li>
+                  <a href="product.html" style="text-decoration: none; display: inline-block; padding: 8px 0"
+                    >Product</a
+                  >
+                </li>
+                <li>
+                  <a href="solutions.html" style="text-decoration: none; display: inline-block; padding: 8px 0"
+                    >Solutions</a
+                  >
+                </li>
+                <li>
+                  <a href="industries/index.html" style="text-decoration: none; display: inline-block; padding: 8px 0"
+                    >Industries</a
+                  >
+                </li>
+                <li>
+                  <a href="switch.html" style="text-decoration: none; display: inline-block; padding: 8px 0"
+                    >Switching</a
+                  >
+                </li>
+                <li>
+                  <a href="pricing.html" style="text-decoration: none; display: inline-block; padding: 8px 0"
+                    >Pricing</a
+                  >
+                </li>
+                <li>
+                  <a href="demo.html" style="text-decoration: none; display: inline-block; padding: 8px 0"
+                    >Get a demo</a
+                  >
+                </li>
+              </ul>
+            </nav>
+            <nav aria-label="Industries" style="flex: 1 1 380px; max-width: 460px">
+              <h2 style="margin: 0; font-size: 17px; font-weight: 500">CRM by industry</h2>
+              <ul
+                style="
+                  list-style: none;
+                  margin: 8px 0 0;
+                  padding: 0;
+                  display: grid;
+                  grid-template-columns: repeat(2, minmax(0, 1fr));
+                  column-gap: 24px;
+                "
+              >
+                <li>
+                  <a
+                    href="industries/manufacturing-crm.html"
+                    style="text-decoration: none; display: inline-block; padding: 8px 0"
+                    >Manufacturing</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="industries/real-estate-crm.html"
+                    style="text-decoration: none; display: inline-block; padding: 8px 0"
+                    >Real estate</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="industries/higher-education-crm.html"
+                    style="text-decoration: none; display: inline-block; padding: 8px 0"
+                    >Higher education</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="industries/edtech-crm.html"
+                    style="text-decoration: none; display: inline-block; padding: 8px 0"
+                    >EdTech</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="industries/coaching-institute-crm.html"
+                    style="text-decoration: none; display: inline-block; padding: 8px 0"
+                    >Coaching institutes</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="industries/financial-services-crm.html"
+                    style="text-decoration: none; display: inline-block; padding: 8px 0"
+                    >Financial services</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="industries/insurance-crm.html"
+                    style="text-decoration: none; display: inline-block; padding: 8px 0"
+                    >Insurance</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="industries/healthcare-crm.html"
+                    style="text-decoration: none; display: inline-block; padding: 8px 0"
+                    >Healthcare</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="industries/travel-crm.html"
+                    style="text-decoration: none; display: inline-block; padding: 8px 0"
+                    >Travel</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="industries/it-services-crm.html"
+                    style="text-decoration: none; display: inline-block; padding: 8px 0"
+                    >IT services</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="industries/marketing-agency-crm.html"
+                    style="text-decoration: none; display: inline-block; padding: 8px 0"
+                    >Marketing agencies</a
+                  >
+                </li>
+              </ul>
+            </nav>
+          </div>
+          <div
+            style="
+              margin-top: 40px;
+              padding-top: 22px;
+              border-top: 1px solid #dce6f0;
+              display: flex;
+              flex-wrap: wrap;
+              gap: 8px 40px;
+              justify-content: space-between;
+              color: #44566c;
+            "
+          >
+            <span>© 2026 Grownue</span><span>[ADD LINKS: About, Contact, Privacy, Terms, Security]</span>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
