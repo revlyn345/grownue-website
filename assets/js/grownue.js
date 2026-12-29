@@ -203,6 +203,18 @@
     });
   }
 
+  // Show the contact email wherever a page has room for it.
+  var contactEmail = (window.GROWNUE_CONFIG || {}).contactEmail;
+  if (contactEmail) {
+    document.querySelectorAll('[data-email]').forEach(function (link) {
+      link.href = 'mailto:' + contactEmail;
+      link.textContent = contactEmail;
+    });
+    document.querySelectorAll('[data-email-show]').forEach(function (part) {
+      part.hidden = false;
+    });
+  }
+
   // Close the Industries menu with Escape, or by clicking outside it.
   document.addEventListener('click', function (event) {
     document.querySelectorAll('header details[open], details.dd[open]').forEach(function (menu) {

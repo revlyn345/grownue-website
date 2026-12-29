@@ -210,3 +210,89 @@ summary::-webkit-details-marker {
     transition: none !important;
   }
 }
+
+/* Footer company links */
+.legal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 24px;
+}
+.legal a {
+  padding: 4px 0;
+  color: #44566c;
+  text-decoration: none;
+}
+.legal a:hover,
+.legal a[aria-current] {
+  color: #0176d3;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* About, Contact, Privacy, Terms and Security pages */
+.doc-hero {
+  max-width: 900px;
+  box-sizing: border-box;
+  margin: 0 auto;
+  padding: 72px 24px 190px;
+  text-align: center;
+  color: #ffffff;
+}
+.doc-hero h1 {
+  margin: 0;
+  font-weight: 400;
+  font-size: clamp(40px, 5.4vw, 68px);
+  line-height: 1.06;
+  letter-spacing: -0.03em;
+}
+.doc-hero p {
+  margin: 20px 0 0;
+  font-size: 20px;
+}
+.doc {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 16px 24px 56px;
+  font-size: 18px;
+  line-height: 1.65;
+}
+.doc h2 {
+  margin: 44px 0 10px;
+  font-weight: 500;
+  font-size: 27px;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+}
+.doc > h2:first-child {
+  margin-top: 0;
+}
+.doc p,
+.doc ul {
+  margin: 0 0 16px;
+}
+.doc ul {
+  padding-left: 22px;
+}
+.doc li {
+  margin: 6px 0;
+}
+.doc a:not(.cta) {
+  color: #0176d3;
+  text-underline-offset: 4px;
+}
+.doc-date {
+  color: #44566c;
+  font-size: 16px;
+}
+.doc .cta {
+  display: inline-flex;
+  align-items: center;
+  min-height: 52px;
+  margin-top: 8px;
+  padding: 0 24px;
+  border-radius: 10px;
+  background: #0176d3;
+  color: #ffffff;
+  font-weight: 500;
+  text-decoration: none;
+}
